@@ -46,10 +46,22 @@ Basic Flow
 
 * User Profile
     * Location
-    * `bool` Notification
-    * `string[]` intrests, skills
-    * Experience
     * Range
+    * `bool` Notification
+    * `string[]` intrests, _skills_
+    * Experience
+    * Allow for simple interests, then other field where user can specify more information
+    * Go to profile-page to allow user to fill out more information
+
+* Job Posting
+    * Posintion
+    * Requirements
+    * Ability to apply
+    * Description
+    * location
+    * related jobs
+    * Employer
+
 
 * Apply
     * Send User Profile
