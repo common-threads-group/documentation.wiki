@@ -32,3 +32,24 @@ Pages:
    * Chat Page - message employer
    * Notification Page - A more indepth
    * Job Page - Allow for more information about job, ability to apply, ability to start chat
+
+Basic Flow
+---
+* Register
+  * Email
+  * Phone number
+  * Name
+  * Password
+  * After Registration Build Profile
+* Login
+    * Username / Password
+
+* User Profile
+    * Location
+    * `bool` Notification
+    * `string[]` intrests, skills
+    * Experience
+    * Range
+
+* Apply
+    * Send User Profile
