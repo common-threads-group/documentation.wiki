@@ -24,7 +24,7 @@ function foo (x) {
 }
 ```
     * Put a comment at the top of Classes or modules similar to:
-```js
+``` js
 /**
  * @class Bar: This class handles xyz
  */
