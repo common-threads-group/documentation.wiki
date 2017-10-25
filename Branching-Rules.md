@@ -1,5 +1,5 @@
 ### Branches
-The collaborator will then create a branch from the `Dev` branch, this allows the collaborator to work on the task and make changes to the project without affecting the **master** branch.  If the issue you are working on is dependent on a branch that has not yet been merged into master, you will create a branch from master, merge the branch your issue is dependent on into the newly created branch, then implement your issue.  
+The collaborator will then create a branch from the `Dev` branch, this allows the collaborator to work on the task and make changes to the project without affecting the **master** branch.  If the issue you are working on is dependent on a branch that has not yet been merged into `Dev`, you will create a branch from `Dev`, merge the branch your issue is dependent on into the newly created branch, then implement your issue.  
 
 * Keep Master Clean ( i.e. Do **not** push breaking changes to master)
 * Merge branches into `Dev`. Then merge `Dev` into master when a feature is done.
