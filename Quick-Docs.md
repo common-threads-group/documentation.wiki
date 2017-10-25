@@ -1,7 +1,8 @@
 ### General
 * [HTTP Rest](https://en.wikipedia.org/wiki/Representational_state_transfer)
 * [HTTP Status Codes](https://httpstatuses.com/)
-* 
+* [Json Format](http://jsonapi.org/)
+
 
 ### Client
 * [Ember JS](https://www.emberjs.com/)
@@ -17,5 +18,7 @@
 * [Gate Keeper](https://github.com/onehilltech/blueprint-gatekeeper)
 
 ### Deployment
-* aws
-* travis ci
+* [AWS](https://aws.amazon.com)
+* [AWS Simple Docs](https://www.expeditedssl.com/aws-in-plain-english)
+* [AWS Docs](https://aws.amazon.com/documentation/) *good luck*
+* [Travis CI](https://docs.travis-ci.com/)
