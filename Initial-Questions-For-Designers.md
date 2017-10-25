@@ -27,7 +27,8 @@ Users:
 Pages:
    * Profile - User information, editable, upload documents
    * Homepage - Feed of open jobs in your area
-       * Available Jobs
+       * Available Jobs Feed
+       * Search Bar - This allows a user to search across all employers
    * Chat Page - message employer
    * Notification Page - A more indepth
    * Job Page - Allow for more information about job, ability to apply, ability to start chat
