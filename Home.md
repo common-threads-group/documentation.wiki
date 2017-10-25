@@ -22,7 +22,9 @@ This wiki will house information about the project as well as where to find furt
 4) Branch is Pull Requested back into `Dev`
     a) Travis CI passes
     b) Reviewers Approve Code
+
 ...
+
 5) After N issues have been merged and It works with UI and API New Feature Branch
     a) Merge `Dev` into `master`
     b) Create New Branch `feature#`
