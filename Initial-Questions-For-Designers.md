@@ -17,3 +17,17 @@ Questions
 Tips to Increase Productivity
 ---
 * Feel free to send us links to other websites/apps that have similar functionality to this.
+
+Tips
+---
+
+Users:
+  - Primary Users: People looking for 
+
+Pages:
+   * Profile - User information, editable, upload documents
+   * Homepage - Feed of open jobs in your area
+       * Available Jobs
+   * Chat Page - message employer
+   * Notification Page - A more indepth
+   * Job Page - Allow for more information about job, ability to apply, ability to start chat
