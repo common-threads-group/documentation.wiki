@@ -68,7 +68,7 @@ Response:
     token: Token
 }
 ```
-
+_Anything below here needs a token_
 #### Get User's Profile `GET /profile/:userId`
 Response:
 ```js
@@ -104,10 +104,10 @@ Response:
     newSkills: String[]
 }
 ```
-_This will append to the skills list, PUT will replace_
 Response:
 ```js
 {
     skills: String[]
 }
 ```
+_This will append to the skills list, PUT will replace_
