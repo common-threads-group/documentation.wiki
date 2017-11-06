@@ -35,19 +35,37 @@ _A `ProfileId` is an `ObjectId` that exists in the Profile Collection_
 Body:
 ```js
 {
-    name: String,
-    email: String,
-    password: String,
-    phoneNumber: String
+    data: {
+        name: String,
+        email: String,
+        password: String,
+        phoneNumber: String
+    }
 }
 ```
 Response:
 ```js
 {
-    
-userId: String,
-    profile: Profile,
-    token: Token
+    data: {
+        token: String,
+        id: ObjectId,
+        type: String
+    },
+    relationships: {
+        profile: {           
+            location: {
+                longitude: Float,
+                latitude: Float 
+            },
+            skills: String[],
+            about: String,
+            education: String,
+            birthdate: Date,
+            isNull: bool,
+            id: ObjectId,
+            type: String
+        }
+    }
 }
 ```
 
@@ -55,18 +73,37 @@ userId: String,
 Body:
 ```js
 {
-    email: String,
-    password: String
+    data: {
+        email: String,
+        password: String
+    }
 }
 ```
 Response:
 ```js
 {
-    userId: ObjectId,
-    name: String,
-    phoneNumber: String,
-    profile: Profile,
-    token: Token
+    data: {
+        phoneNumber: String,
+        name: String,
+        token: String,
+        id: ObjectId,
+        type: String
+    },
+    relationships: {
+        profile: {           
+            location: {
+                longitude: Float,
+                latitude: Float 
+            },
+            skills: String[],
+            about: String,
+            education: String,
+            birthdate: Date,
+            isNull: bool,
+            id: ObjectId,
+            type: String
+        }
+    }
 }
 ```
 _Anything below here needs a token_
@@ -74,41 +111,78 @@ _Anything below here needs a token_
 Response:
 ```js
 {
-    profile: Profile
+    data: {           
+        location: {
+            longitude: Float,
+            latitude: Float 
+        },
+        skills: String[],
+        about: String,
+        education: String,
+        birthdate: Date,
+        isNull: bool,
+        id: ObjectId,
+        type: String
+    }
 }
 ```
 #### Update User's Profile `PUT /profile/:userId`
 Body:
 ```js
 {
-    location: {
-        longitude: Float,
-        latitude: Float 
-    },
-    skills: String[],
-    about: String,
-    education: String,
-    birthdate: Date,
+    data: {           
+        location: {
+            longitude: Float,
+            latitude: Float 
+        },
+        skills: String[],
+        about: String,
+        education: String,
+        birthdate: Date,
+        isNull: bool,
+        id: ObjectId,
+        type: String
+    }
 }
 ```
 _each field is nullable, only update non null fields_
 Response:
 ```js
 {
-    profile: Profile
+    data: {           
+        location: {
+            longitude: Float,
+            latitude: Float 
+        },
+        skills: String[],
+        about: String,
+        education: String,
+        birthdate: Date,
+        isNull: bool,
+        id: ObjectId,
+        type: String
+    }
 }
 ```
 
 #### Append new skills `PATCH /profile/:userId/skill`
 ```js
 {
-    newSkills: String[]
+    data: [{
+        name: String,
+        id: String, //JSON API Requires this, but it doesn't make sense
+        type: String
+    }]
 }
 ```
 Response:
 ```js
 {
-    skills: String[]
+    data: [{
+        name: String,
+        id: String, //JSON API Requires this, but it doesn't make sense
+        type: String
+    }]
 }
 ```
 _This will append to the skills list, PUT will replace_
