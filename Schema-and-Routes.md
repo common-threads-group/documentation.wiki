@@ -44,7 +44,8 @@ Body:
 Response:
 ```js
 {
-    userId: String,
+    
+userId: String,
     profile: Profile,
     token: Token
 }
