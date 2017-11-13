@@ -83,25 +83,43 @@ Response:
 ```js
 {
     data: {
-        phoneNumber: String,
-        name: String,
-        token: String,
+        attribute : {
+            phoneNumber: String,
+            name: String,
+            token: String
+        },
         id: ObjectId,
         type: String
     },
     relationships: {
         profile: {           
-            location: {
-                longitude: Float,
-                latitude: Float 
+            data: {
+                attributes: {            
+                    location: {
+                        longitude: Float,
+                        latitude: Float 
+                    },
+                    skills: String[],
+                    about: String,
+                    education: String,
+                    birthdate: Date,
+                    isNull: bool,
+                },
+                id: ObjectId,
+                type: String
             },
-            skills: String[],
-            about: String,
-            education: String,
-            birthdate: Date,
-            isNull: bool,
-            id: ObjectId,
-            type: String
+            relationships: {
+                education: [{
+
+                }],
+                expirience: [{
+
+                }],
+                skills: [],
+                occupation: [{
+
+                }]
+            }
         }
     }
 }
