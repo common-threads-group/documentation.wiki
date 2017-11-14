@@ -50,6 +50,7 @@ Body
 }
 ```
 _we can now use that \_id to create a user_
+
 3) Create the user
 `POST /v1/user/:accountId`
 Header
