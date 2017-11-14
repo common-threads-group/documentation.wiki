@@ -108,7 +108,33 @@ Body
 }
 ```
 
-5) Get a user after login
+5) Get the Account
+`GET /gatekeeper/v1/accounts?email=<email>`
+Header
+```
+Content-Type:application/json
+Authorization:bearer <token>
+```
+**Response**
+```js
+{
+    "accounts": [
+        {
+            "_id": <accountId>,
+            "username": "test",
+            "email": "test@test.com",
+            "created_by": "5a02944ad05605078a17da82",
+            "_stat": {
+                "created_at": "2017-11-14T04:49:46.929Z"
+            },
+            "scope": [],
+            "enabled": true
+        }
+    ]
+}
+```
+
+6) Get a user after login
 `GET /v1/user/:accountId`
 Header
 ```
@@ -161,5 +187,5 @@ Authorization:bearer <token>
 }
 ```
 
-6) ???
-7) Profit!
+7) ???
+8) Profit!
