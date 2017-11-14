@@ -87,5 +87,79 @@ Body
 }
 ```
 
+4) Logging in with a user
+`POST /gatekeeper/v1/oauth2/token`
+Body
+```js
+{
+  "client_id": "5a02944ad05605078a17da82",
+  "client_secret": <secret>,
+  "grant_type":"password",
+  "username": "test",
+  "password": "1234"
+}
+```
+**Response**
+```js
+{
+    "token_type": "Bearer",
+    "access_token": <token>,
+    "refresh_token": <refreshToken>
+}
+```
 
+5) Get a user after login
+`GET /v1/user/:accountId`
+Header
+```
+Content-Type:application/json
+Authorization:bearer <token>
+```
+**Response**
+```js
+{
+    data: {
+        attribute : {
+            phoneNumber: String,
+            name: String,
+            token: String
+        },
+        id: ObjectId,
+        type: String
+    },
+    relationships: {
+        profile: {           
+            data: {
+                attributes: {            
+                    location: {
+                        longitude: Float,
+                        latitude: Float 
+                    },
+                    skills: String[],
+                    about: String,
+                    education: String,
+                    birthdate: Date,
+                    isNull: bool,
+                },
+                id: ObjectId,
+                type: String
+            },
+            relationships: {
+                education: [{
 
+                }],
+                expirience: [{
+
+                }],
+                skills: [],
+                occupation: [{
+
+                }]
+            }
+        }
+    }
+}
+```
+
+6) ???
+7) Profit!
