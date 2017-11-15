@@ -62,11 +62,13 @@ Body
 ```js
 {
     data: {
-      firstName: String,
-      lastName:  String,
-      city: String,
-      state: String,
-      radius: Number,
+        attributes: {
+          firstName: String,
+          lastName:  String,
+          city: String,
+          state: String,
+          radius: Number
+        }
     }
 }
 ```
