@@ -23,7 +23,7 @@
 - School Name
 - Location
 - Date Range
-- About
+- About (text field)
 
 *Experience*
 - Company Icon
@@ -31,7 +31,7 @@
 - Company Name
 - Location
 - Date Range
-- About
+- About (text field)
 
 *Occupation*
 - name
