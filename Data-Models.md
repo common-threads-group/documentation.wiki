@@ -38,3 +38,23 @@
 
 *Skill*
 - name
+
+*Company*
+- Description
+- Name
+- Logo
+- Location
+
+*Job*
+- Company Logo
+- Title
+- People to contact
+- Location
+- Description
+- Requirements
+
+*Employee*
+- Company
+- Name
+- Phone Number
+- Title
