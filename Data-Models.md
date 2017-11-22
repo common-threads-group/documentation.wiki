@@ -15,7 +15,7 @@
 - portfolio document
 - resume document
 - profile picture
-- Headline
+- About
 
 *Education*
 - School Icon
