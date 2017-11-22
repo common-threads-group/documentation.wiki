@@ -8,8 +8,8 @@
 - radius
 
 *Profile*
-- occupation(s) - job types essentially
-- skill(s) - things you’re good at
+- Occupations - job types essentially
+- Skills - things you’re good at
 - experience - jobs you’ve had
 - education - schools you’ve attended
 - portfolio document
@@ -32,3 +32,9 @@
 - Location
 - Date Range
 - About
+
+*Occupation*
+- name
+
+*Skill*
+- name
