@@ -1,6 +1,6 @@
 *User*
-First name
-last name
+- First name
+- last name
 email
 password
 city
