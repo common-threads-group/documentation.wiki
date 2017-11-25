@@ -63,3 +63,8 @@
 - Employee
 - User
 - content
+
+*Conversation*
+- Messages
+- User
+- Employee
