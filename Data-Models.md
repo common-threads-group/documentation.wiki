@@ -66,7 +66,6 @@
 - conversationId
 
 *Conversation* ❌
-- Messages
 - User
 - Employee
 
