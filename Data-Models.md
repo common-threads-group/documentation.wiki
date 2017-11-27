@@ -69,3 +69,12 @@
 - Messages
 - User
 - Employee
+
+*Saved Search* ❌
+- Search Text
+- Search Location (because a user can include location in their search
+- User
+
+*Saved Job* ❌
+- Job
+- User
