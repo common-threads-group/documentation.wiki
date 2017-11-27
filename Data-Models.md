@@ -1,4 +1,4 @@
-*User*
+*User* - ✅ 
 - First name
 - last name
 - email
@@ -7,7 +7,7 @@
 - state
 - radius
 
-*Profile*
+*Profile* ✅ 
 - Occupations - job types essentially
 - Skills - things you’re good at
 - experience - jobs you’ve had
@@ -17,7 +17,7 @@
 - profile picture
 - About
 
-*Education*
+*Education* ✅ 
 - School Icon
 - Title
 - School Name
@@ -25,7 +25,7 @@
 - Date Range
 - About (text field)
 
-*Experience*
+*Experience* ✅ 
 - Company Icon
 - Job title
 - Company Name
@@ -33,19 +33,19 @@
 - Date Range
 - About (text field)
 
-*Occupation*
+*Occupation* ✅ 
 - name
 
-*Skill*
+*Skill* ✅ 
 - name
 
-*Company*
+*Company* ✅ 
 - Description
 - Name
 - Logo
 - Location
 
-*Job*
+*Job* ❌ 
 - Company Logo
 - Title
 - People to contact
@@ -53,18 +53,19 @@
 - Description
 - Requirements
 
-*Employee*
+*Employee* ❌
 - Company
 - Name
 - Phone Number
 - Title
 
-*Message*
+*Message* ❌
 - Employee
 - User
 - content
+- conversationId
 
-*Conversation*
+*Conversation* ❌
 - Messages
 - User
 - Employee
