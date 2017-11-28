@@ -204,3 +204,22 @@ Response:
 }
 ```
 _This will append to the skills list, PUT will replace_
+
+### Skill
+
+### Chat
+
+The routes for Chat Functionality
+
+#### Create new
+
+
+
+
+
+
+
+/profiles/:userId ❌ 
+/users/:userId/profile ✔️
+
+
