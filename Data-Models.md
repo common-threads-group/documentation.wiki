@@ -39,7 +39,7 @@
 *Skill* ✅ 
 - name
 
-*Company* ✅ 
+*Company* ❌ 
 - Description
 - Name
 - Logo
@@ -64,10 +64,13 @@
 - User
 - content
 - conversationId
+- fromId 
+- _id
 
 *Conversation* ❌
-- User
-- Employee
+- UserId
+- ( Employee | Job ) _a user could have a convo with anyone that can respond_
+- _id
 
 *Saved Search* ❌
 - Search Text
