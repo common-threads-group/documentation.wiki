@@ -16,6 +16,7 @@
 - resume document
 - profile picture
 - About
+- Headline
 
 *Education* ✅ 
 - School Icon
