@@ -50,7 +50,6 @@
 - Company
 - Title
 - People to contact
-- Location
 - Description
 - Requirements
 
