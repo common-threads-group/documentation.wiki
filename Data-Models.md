@@ -47,7 +47,7 @@
 - Location
 
 *Job* ❌ 
-- Company Logo
+- Company
 - Title
 - People to contact
 - Location
